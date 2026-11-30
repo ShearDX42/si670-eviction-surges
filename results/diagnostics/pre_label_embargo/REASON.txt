@@ -1,0 +1,1 @@
+Superseded diagnostic run. Training and validation originally used November/December labels that would not yet be available for January under the maximum simulated two-month reporting lag. Final runs omit these two months in both fitting years. This correction was motivated by temporal validity, not test-score improvement. Do not cite these diagnostic metrics as final results.

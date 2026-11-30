@@ -1,0 +1,58 @@
+[
+  {
+    "path": "data/raw/columbus.csv",
+    "url": "https://dev.evictionlab.org/uploads/columbus_monthly_2020_2021.csv",
+    "bytes": 1336246,
+    "sha256": "be60d3bd31b6e4c3287063b75a400bda59f778c7c3c40951f1e26b1e6c02e17a",
+    "snapshot_recorded_utc": "2026-11-30T22:07:10.973758+00:00"
+  },
+  {
+    "path": "data/raw/milwaukee.csv",
+    "url": "https://dev.evictionlab.org/uploads/milwaukee_monthly_2020_2021.csv",
+    "bytes": 1208939,
+    "sha256": "4fa5ad30bdec5ff28d3be35272b485d41d23963f0f23af37b3d49dcb3c8c83f5",
+    "snapshot_recorded_utc": "2026-11-30T22:07:11.028529+00:00"
+  },
+  {
+    "path": "data/raw/minneapolis.csv",
+    "url": "https://dev.evictionlab.org/uploads/minneapolis_monthly_2020_2021.csv",
+    "bytes": 1917912,
+    "sha256": "bb0a7dcac97b7afec430114ce644c68098b4cf036f9b45cf78705c16ad0b9a71",
+    "snapshot_recorded_utc": "2026-11-30T22:07:14.535522+00:00"
+  },
+  {
+    "path": "data/raw/philadelphia.csv",
+    "url": "https://dev.evictionlab.org/uploads/philadelphia_monthly_2020_2021.csv",
+    "bytes": 1638971,
+    "sha256": "02b208dbb3e84b378c108c298dd7a7a0263e4cd29c4aacb849e59099dc4fa259",
+    "snapshot_recorded_utc": "2026-11-30T22:07:11.026076+00:00"
+  },
+  {
+    "path": "data/raw/tracts_27.zip",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_27_tract_500k.zip",
+    "bytes": 1086911,
+    "sha256": "421c5507131a5fb56332fed48164d38b2dce17cc467a82b35ae4f783729b230e",
+    "snapshot_recorded_utc": "2026-11-30T22:07:12.568537+00:00"
+  },
+  {
+    "path": "data/raw/tracts_39.zip",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_39_tract_500k.zip",
+    "bytes": 1678581,
+    "sha256": "2a60aab843a7a3a887bc36eb8b28a397d7a4b779bc255cde8cea6c7061602449",
+    "snapshot_recorded_utc": "2026-11-30T22:07:12.555859+00:00"
+  },
+  {
+    "path": "data/raw/tracts_42.zip",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_42_tract_500k.zip",
+    "bytes": 1938860,
+    "sha256": "ce75fc820fc76be29bd216be7f9d91ace545c653d8ec2a68c5997ee31e210ec6",
+    "snapshot_recorded_utc": "2026-11-30T22:07:10.153035+00:00"
+  },
+  {
+    "path": "data/raw/tracts_55.zip",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_55_tract_500k.zip",
+    "bytes": 1155833,
+    "sha256": "d1108635dcad34c102da094a97a6ffcb810c5f3608e40b2783428ecf87722bf1",
+    "snapshot_recorded_utc": "2026-11-30T22:07:10.148023+00:00"
+  }
+]
