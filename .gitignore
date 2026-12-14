@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+results/models/
+results/predictions/
+*.zip
+results/ranking_followup/rankings.csv

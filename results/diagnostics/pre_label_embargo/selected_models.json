@@ -1,0 +1,21 @@
+{
+  "logistic": {
+    "group": "A_local",
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  "knn": {
+    "group": "A_local",
+    "parameters": {
+      "n_neighbors": 90
+    }
+  },
+  "random_forest": {
+    "group": "A_local",
+    "parameters": {
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    }
+  }
+}

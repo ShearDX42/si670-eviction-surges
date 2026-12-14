@@ -1,0 +1,5 @@
+region,tracts,source_tracts,rows_2022_2025,missing_counts,first_month,last_month,unmapped_filings_2022_2025,water_tract_filings_2022_2025
+philadelphia,408,408,19584,0,2021-01-01,2025-12-01,918,0
+milwaukee,301,302,14448,0,2021-01-01,2025-12-01,7357,1
+columbus,328,328,15744,0,2021-01-01,2025-12-01,8166,0
+minneapolis,472,472,22656,0,2021-01-01,2025-12-01,6012,0
